@@ -1,5 +1,10 @@
 # Active-Directory-Lab
 
+**Goals:**
+- Practice common IT support tasks and prepare for CompTIA A+ exam.
+- Practice managing users, groups, OUs, and group policies.
+- Troubleshoot common IT support issues.
+
 **Status: In progress**
 
 ## Environment
