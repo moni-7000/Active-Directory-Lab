@@ -15,6 +15,7 @@
 ![DC01 Settings2](../ScreenShots/DC01create2.png)
 
 - After this, I started the VM and began the Windows Server installation
+- And lastly renamed the computer to DC01 in server manager
   
 
 **Challenges during this step:**
