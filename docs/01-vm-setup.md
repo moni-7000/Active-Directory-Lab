@@ -1,4 +1,4 @@
-**Build Log**
+# **Build Log**
 
 **12-30-2026  - VM setup and installation**
 
@@ -15,6 +15,7 @@
 ![DC01 Settings2](../ScreenShots/DC01create2.png)
 
 - After this, I started the VM and began the Windows Server installation
+  
 
 **Challenges during this step:**
 - Problem: Black screen upon first starting VM
