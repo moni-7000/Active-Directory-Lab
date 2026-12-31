@@ -16,8 +16,7 @@
 | Client | Windows 11 Enterprise (evaluation) | 4 GB | 64 GB | Domain member (planned) |
 
 
-###Lab Progress
-
+##Lab Progress
 - [x] Install VirtualBox
 - [ ] Create DC01 and install Windows Server
 - [ ] Set a static IP
