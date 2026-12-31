@@ -10,4 +10,4 @@
   - *4096 MB RAM*
   - *2 CPUs*
   - *60 GB Disk Size*
-![DC01 Settings]("C:\Users\agomo\OneDrive\Pictures\ScreenShots\DC01create1.png")
+![DC01 Settings](../ScreenShots/DC01create1)
