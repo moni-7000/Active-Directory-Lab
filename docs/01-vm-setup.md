@@ -10,6 +10,9 @@
   - *4096 MB RAM*
   - *2 CPUs*
   - *60 GB Disk Size*
+  - Use EFI for modern UFEI firmware
   
 ![DC01 Settings](../ScreenShots/DC01create1.png)
 ![DC01 Settings2](../ScreenShots/DC01create2.png)
+
+
