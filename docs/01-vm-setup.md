@@ -18,6 +18,7 @@
 - Renamed to DC01 in server manager, and took a snapshot in VirtualBox
   
 
+
 **Challenges faced during this step:**
 - Problem: Black screen upon first starting VM
   - Actions taken: Waited, observed logs, and saw it stalled during EFI startup
