@@ -10,9 +10,17 @@
   - *4096 MB RAM*
   - *2 CPUs*
   - *60 GB Disk Size*
-  - Use EFI for modern UFEI firmware
   
 ![DC01 Settings](../ScreenShots/DC01create1.png)
 ![DC01 Settings2](../ScreenShots/DC01create2.png)
 
+- Started VM and installed Windows Server
 
+**Challenges during this step:**
+- Problem: Black screen upon first starting VM
+  - Actions taken: Waited, observed logs, and saw it stalled during EFI startup
+  - Solution: Disabaling UEFI (used BIOS instead)
+  - Result: VM was able to boot correctly and begin Windows Server installation.
+
+**Things that I learned:**
+- Differences between BIOS & MBR, vs UEFI & GPT: MBR tops out at about 2TB disk space and 4 maximum partitions, while GPT goes far beyond.
