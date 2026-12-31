@@ -10,4 +10,4 @@
   - *4096 MB RAM*
   - *2 CPUs*
   - *60 GB Disk Size*
-![DC01 Settings](../ScreenShots/DC01create1)
+![DC01 Settings](../ScreenShots/DC01create1.png)
