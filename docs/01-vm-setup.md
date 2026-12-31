@@ -16,7 +16,8 @@
 
 - After this, I started the VM and began the Windows Server installation
 - Renamed to DC01 in server manager, and took a snapshot in VirtualBox
-  
+
+  ![Server Manager](../ScreenShots/ServerManager1.png)
 
 
 **Challenges faced during this step:**
