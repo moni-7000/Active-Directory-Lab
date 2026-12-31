@@ -15,10 +15,10 @@
 ![DC01 Settings2](../ScreenShots/DC01create2.png)
 
 - After this, I started the VM and began the Windows Server installation
-- And lastly renamed the computer to DC01 in server manager
+- Renamed to DC01 in server manager, and took a snapshot in VirtualBox
   
 
-**Challenges during this step:**
+**Challenges faced during this step:**
 - Problem: Black screen upon first starting VM
   - Actions taken: Waited, observed logs, and saw it stalled during EFI startup
   - Solution: Disabaling UEFI (used BIOS instead)
